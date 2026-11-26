@@ -1,0 +1,13 @@
+body{
+    background-color: black;
+    text-align: center;
+    margin: 300px 0;
+}
+
+
+h1{
+    font-size: 80px;
+    font-weight: 700;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: red;
+}
